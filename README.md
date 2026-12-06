@@ -2,7 +2,7 @@
 i'm a R&D and activist in the intersection of Education, Games and Politics.
 
 ## Where to find me
- - [cecere.xyz](https://cecere.xyz)
+ - [stefanocecere.com](https://stefanocecere.com)
  - [github.com/StefanoCecere](https://github.com/StefanoCecere)
  - ![facebook.com/StefanoCecere](https://www.facebook.com/StefanoCecere)
  - [twitter.com/StefanoCecere](https://twitter.com/StefanoCecere)
